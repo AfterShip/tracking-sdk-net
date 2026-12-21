@@ -35,6 +35,8 @@ namespace AfterShipTracking
         /// <summary>
         /// Custom API domain. Only http, socks4, socks4a, socks5 are allowed.
         /// </summary>
+        [System.Text.Json.Serialization.JsonIgnore]
+        [Newtonsoft.Json.JsonIgnore]
         public string Proxy { get; set; }
 
         /// <summary>
