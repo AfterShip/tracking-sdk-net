@@ -40,11 +40,15 @@ namespace AfterShipTracking
         /// <summary>
         /// Custom API domain.
         /// </summary>
+        [System.Text.Json.Serialization.JsonIgnore]
+        [Newtonsoft.Json.JsonIgnore]
         public string ApiKey { get; set; }
 
         /// <summary>
         /// AfterShip API secret for AES or RSA authentication method.
         /// </summary>
+        [System.Text.Json.Serialization.JsonIgnore]
+        [Newtonsoft.Json.JsonIgnore]
         public string ApiSecret { get; set; }
 
         /// <summary>
