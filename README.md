@@ -38,7 +38,7 @@ Before you begin to integrate:
 
 ### API and SDK Version
 
-- SDK Version: 16.0.0
+- SDK Version: 16.0.1
 - API Version: 2026-07
 ## Quick Start
 
